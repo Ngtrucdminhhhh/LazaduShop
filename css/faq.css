@@ -1,0 +1,132 @@
+.backgroundlogo {
+    padding-bottom: 20px;
+    box-shadow: 0px 0px 30px #000;
+}
+
+.header-container {
+    display: flex;
+    padding-left: 420px;
+    padding-top: 40px;
+    align-items: center;
+}
+
+.header-container a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #000;
+    font-size: 30px;
+}
+
+.header-container a.logo {
+    font-size: 55px;
+    margin: 0px 60px;
+    pointer-events: none;
+}
+
+.header-container a:hover {
+    color: #edecec;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    padding-left: 130px;
+}
+
+.header-icons i {
+    margin-left: 20px;
+    font-size: 20px;
+    color: #000;
+    margin-top: 40px;
+}
+
+/*           */
+body {
+    font-family: Arial;
+    font-size: 17px;
+}
+
+.img-banner {
+    position: relative;
+    max-width: auto;
+    margin: 0 auto;
+}
+
+.img-banner img {
+    vertical-align: middle;
+}
+
+.img-banner .content {
+    position: absolute;
+    bottom: 0;
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.5);
+    color: #f1f1f1;
+    width: 100%;
+    padding: 20px;
+}
+
+/*           */
+.btn-primary {
+    background-color: #000; 
+    border-color: #000;
+    white-space: nowrap;
+    opacity: 80%;
+}
+
+.btn-primary:hover {
+    background-color: #333;
+}
+
+.collapse{
+    padding-top: 10px;
+}
+
+
+/*           */
+.icon-bar {
+    position: fixed;
+    top: 80%;
+    left: 96.5%;
+    border: 2px solid;
+    border-radius: 5px;
+    transform: translateY(-50%);
+}
+
+.icon-bar a {
+    display: block;
+    text-align: center;
+    padding: 16px;
+    transition: all 0.3s ease;
+    color: #edecec;
+    font-size: 10px;
+}
+
+.icon-bar a:hover {
+    background-color: #f75564;
+}
+
+.facebook {
+    background: #3B5998;
+    color: white;
+}
+
+.insta {
+    background: #a70f1e;
+    color: white;
+}
+
+#backtop {
+    width: 50px;
+    height: 50px;
+    background: tomato;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 40px;
+    right: 20px;
+    cursor: pointer;
+}

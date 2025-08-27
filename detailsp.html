@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/detail.css" rel="stylesheet" type="text/css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.0.js"
+        integrity="sha256-JlqSTELeR4TLqP0OG9dxM7yDPqX1ox/HfgiSLBj8+kM=" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Firebase JS -->
+    <script src="js/detail.js" type="module"></script>
+
+    <title>LazaduShop</title>
+</head>
+
+<body>
+    <div class="container-fluid backgroundlogo">
+        <div class="row align-items-center">
+            <div class="col-lg-10 header-container">
+                <a href="home.html">Home</a>
+                <a href="store.html">Our Store</a>
+                <a href="home.html" class="logo"> LAZADU </a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="col-lg-2 header-icons">
+                <a href="login.html" id="user-icon"><i class="fa fa-user-o fa-1x" aria-hidden="true"></i></a>
+                <a href="cart.html"><i class="fa fa-shopping-cart fa-1x" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" style="margin-top: 100px;">
+        <div class="row">
+            <div class="col-lg-5">
+                <div class="img2" id="productImg">
+                    <img src="image/contact.png" alt="" style="width: 100%;">
+                    <!-- Hình sẽ được chèn vào đây -->
+                </div>
+            </div>
+
+            <div class="col-lg-5" style="margin-left:60px;">
+                <p class="text-title1"></p>
+
+                <div class="rating-inventory">
+                    <p class="text-body1" style="display: inline-flex; align-items: center;">
+                        <img src="../image/star.png" style="width: 24px; margin-left: -2px;">
+                    </p>
+                    <p class="text-inventory1" style="display: inline-flex; align-items: center;"></p>
+                </div>
+
+                <div style="margin-top: 80px;">
+                    <p class="quantity-control">
+                        <i class="fa fa-minus" aria-hidden="true" id="decrease-btn"></i>
+                        <span class="quantity">1</span>
+                        <i class="fa fa-plus" aria-hidden="true" id="increase-btn"></i>
+                    </p>
+                </div>
+                
+                <div class="pricecart" style="margin-top: 60px;">
+                    <p class="price1"></p> <!-- Sẽ cập nhật giá ở đây -->
+                    <button type="button" class="btn btn-dark addtocart" id="addtocart">Add to cart</button>
+                </div>
+                
+                <div class="row" style="margin-top: 80px;">
+                    <div class="col-lg-4 d-flex align-items-center">
+                        <img src="image/freeship.png" alt="" class="img1">
+                        <div class="word2">
+                            Free shipping
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 d-flex align-items-center">
+                        <img src="image/paymen.png" alt="" class="img1">
+                        <div class="word3">
+                            100% Payment secure
+                        </div>
+                    </div>
+                    <div class="col-lg-4 d-flex align-items-center">
+                        <img src="image/support2.png" alt="" class="img3">
+                        <div class="word2">
+                            Support 24/7
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" style="margin-top: 80px;">
+        <div class="row">
+            <div class="col-lg-3">
+                <p class="word4">Description:</p>
+                <p class="text-description1"></p>
+            </div>
+
+            <div class="col-lg-2" style="margin-left: 70px;">
+                <p class="word4">Inventory:</p>
+                <p class="text-inventory2"></p>
+            </div>
+
+
+            <div class="col-lg-4" style="margin-left: 15px;">
+                <p class="word4">Last review:</p>
+                <div class="complant">
+                    <div class="star">
+                        <img src="image/star.png" alt="Star">
+                        <img src="image/star.png" alt="Star">
+                        <img src="image/star.png" alt="Star">
+                        <img src="image/star.png" alt="Star">
+                        <img src="image/star.png" alt="Star">
+                    </div>
+                    <p class="word5">"Great product! I'm really satisfied with the quality and fast delivery."</p>
+                    <div class="user">
+                        <img src="image/user.png" alt="User">
+                        <div class="user-info">
+                            <p class="word6">One Piece</p>
+                            <p class="word7">TP Ho Chi Minh</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container horizontal-line"></div>
+
+
+    <div class="container" style="margin-top: 40px;">
+        <div class="arrow-container">
+            <div class="text-container">
+                <p class="word8">Similar items</p>
+
+            </div>
+            <div class="arrows">
+                <i class="fa fa-arrow-left" aria-hidden="true" id="prev-arrow"></i>
+                <i class="fa fa-arrow-right" aria-hidden="true" id="next-arrow"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" style="margin-top: 30px;">
+        <div id="productSlider" class="slider slide" data-ride="slider">
+            <div class="slider-inner">
+                <div class="product" id="product">
+                    <!-- Đây là nơi các sản phẩm sẽ được chèn động -->
+                </div>
+            </div>
+            <a class="slider-control-prev" href="#productSlider" role="button" data-slide="prev">
+            </a>
+            <a class="slider-control-next" href="#productSlider" role="button" data-slide="next">
+            </a>
+        </div>
+    </div>
+
+    <div class="container" style="margin-top: 500px;">
+        <div class="arrow-container">
+            <div class="text-container">
+                <p class="word8">Might Also Like</p>
+
+            </div>
+            <div class="arrows">
+                <i class="fa fa-arrow-left" aria-hidden="true" id="prev-arrow1"></i>
+                <i class="fa fa-arrow-right" aria-hidden="true" id="next-arrow1"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" style="margin-top: 30px;">
+        <div id="productSlider1" class="slider slide" data-ride="slider">
+            <div class="slider-inner">
+                <div class="product1" id="product1">
+                    <!-- Đây là nơi các sản phẩm sẽ được chèn động -->
+                </div>
+            </div>
+            <a class="slider-control-prev" href="#productSlider1" role="button" data-slide="prev">
+            </a>
+            <a class="slider-control-next" href="#productSlider1" role="button" data-slide="next">
+            </a>
+        </div>
+    </div>
+
+    <div class="container space4">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <img src="image/logo.png" alt="" style="height: 70%; width: 100%;">
+                    </div>
+
+                    <div class="col-lg-6">
+                        <p class="word10">LAZADU</p>
+                        <p class="word11">HOUSEHOLD APPLIANCES & DESIGN</p>
+                        <div class="col-sm-6">
+                            <div class="horizontal-line"></div>
+                        </div>
+                        <p class="word12">creative spaces for organized indoor and outdoor living</p>
+
+                        <p class="space5"><i class="fa fa-map-marker" aria-hidden="true"></i> Bình thạnh, Hồ Chí Minh
+                            City</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3"></div>
+
+            <div class="col-lg-3">
+                <div class="follow1">
+                    <p>Follow:</p>
+                    <div class="social-icons">
+                        <a target="_blank" href="https://www.facebook.com/" class="social-icon fb">
+                            <i class="fa fa-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a target="_blank" href="https://www.instagram.com/" class="social-icon instagram">
+                            <i class="fa fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a target="_blank" href="home.html" class="social-icon google">
+                            <i class="fa fa-google" aria-hidden="true"></i>
+                        </a>
+                        <a target="_blank" href="https://www.youtube.com/" class="social-icon youtube">
+                            <i class="fa fa-youtube-play" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="height: 50px;"></div>
+
+    </div>
+
+    <div id="backtop">
+        <i class="fa fa-arrow-up" aria-hidden="true"></i>
+    </div>
+
+    <!--icon-->
+    <div class="icon-bar">
+        <a href="https://www.facebook.com/" class="facebook"><i class="fa fa-facebook"></i></a>
+        <a href="https://www.instagram.com/" class="insta"><i class="fa fa-instagram"></i></a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+@charset "utf-8";
+
+/*        */
+.backgroundlogo {
+    padding-bottom: 20px;
+    box-shadow: 0px 0px 20px #000;
+}
+
+.header-container {
+    display: flex;
+    padding-left: 420px;
+    padding-top: 40px;
+    align-items: center;
+}
+
+.header-container a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #000;
+    font-size: 30px;
+}
+
+.header-container a.logo {
+    font-size: 55px;
+    margin: 0px 60px;
+    pointer-events: none;
+}
+
+.header-container a:hover {
+    color: #edecec;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    padding-left: 130px;
+}
+
+.header-icons i {
+    margin-left: 20px;
+    font-size: 20px;
+    color: #000;
+    margin-top: 40px;
+}
+
+/*                */
+.border-background {
+    box-shadow: 0px 0px 20px #edecec;
+    height: auto;
+    width: 1000px;
+    margin-top: 70px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    position: relative; /* Để mũi tên nằm bên trong .border-background */
+    padding: 20px; 
+}
+
+.arrow-exit-container {
+    position: absolute;
+    cursor: pointer;
+    top: 10px; 
+    left: 10px;
+}
+
+.arrow-exit {
+    width: 30px;
+    height: 30px;
+}
+
+.row.setting {
+    margin-top: 40px;
+}
+
+.vertical-line {
+    border-left: 2px solid #edecec;
+    height: 100%;
+    margin-left: 10px;
+}
+
+.word1 {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.forgetpassword {
+    cursor: pointer;
+    text-decoration: none;
+    color: #000;
+}
+
+
+
+
+/*        */
+#backtop {
+    width: 50px;
+    height: 50px;
+    background: tomato;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 40px;
+    right: 20px;
+    cursor: pointer;
+}
+
+/*        */
+.icon-bar {
+    position: fixed;
+    top: 80%;
+    left: 96.5%;
+    border: 2px solid;
+    border-radius: 5px;
+    transform: translateY(-50%);
+}
+
+.icon-bar a {
+    display: block;
+    text-align: center;
+    padding: 16px;
+    transition: all 0.3s ease;
+    color: #edecec;
+    font-size: 10px;
+}
+
+.icon-bar a:hover {
+    background-color: #f75564;
+}
+
+.facebook {
+    background: #3B5998;
+    color: white;
+}
+
+.insta {
+    background: #a70f1e;
+    color: white;
+}
